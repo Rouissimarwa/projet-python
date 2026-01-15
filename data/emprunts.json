@@ -1,0 +1,44 @@
+[
+    {
+        "code_emprunt": 1,
+        "code_livre": 9,
+        "code_adh": 13,
+        "date_emprunt": "2025-02-01T00:00:00",
+        "date_retour": null
+    },
+    {
+        "code_emprunt": 2,
+        "code_livre": 11,
+        "code_adh": 4,
+        "date_emprunt": "2025-01-18T00:00:00",
+        "date_retour": null
+    },
+    {
+        "code_emprunt": 3,
+        "code_livre": 22,
+        "code_adh": 7,
+        "date_emprunt": "2025-02-05T00:00:00",
+        "date_retour": null
+    },
+    {
+        "code_emprunt": 4,
+        "code_livre": 3,
+        "code_adh": 1,
+        "date_emprunt": "2025-01-10T00:00:00",
+        "date_retour": "2025-01-25T00:00:00"
+    },
+    {
+        "code_emprunt": 5,
+        "code_livre": 16,
+        "code_adh": 18,
+        "date_emprunt": "2025-02-12T00:00:00",
+        "date_retour": null
+    },
+    {
+        "code_emprunt": 6,
+        "code_livre": 5,
+        "code_adh": 18,
+        "date_emprunt": "2025-12-10T22:31:57.391190",
+        "date_retour": "2025-12-10T22:32:30.362656"
+    }
+]

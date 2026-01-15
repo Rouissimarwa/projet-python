@@ -1,0 +1,102 @@
+[
+    {
+        "code_auteur": 1,
+        "nom": "Antoine",
+        "prenom": "de Saint-Exupéry"
+    },
+    {
+        "code_auteur": 2,
+        "nom": "Albert",
+        "prenom": "Camus"
+    },
+    {
+        "code_auteur": 3,
+        "nom": "Victor",
+        "prenom": "Hugo"
+    },
+    {
+        "code_auteur": 4,
+        "nom": "Alexandre",
+        "prenom": "dumas"
+    },
+    {
+        "code_auteur": 5,
+        "nom": "Jules",
+        "prenom": "Verne"
+    },
+    {
+        "code_auteur": 6,
+        "nom": "J.K.",
+        "prenom": "Rowling"
+    },
+    {
+        "code_auteur": 7,
+        "nom": "George",
+        "prenom": "Orwell"
+    },
+    {
+        "code_auteur": 8,
+        "nom": "Paulo",
+        "prenom": "Coelho"
+    },
+    {
+        "code_auteur": 9,
+        "nom": "George",
+        "prenom": "R.R. Martin"
+    },
+    {
+        "code_auteur": 10,
+        "nom": "Naguib",
+        "prenom": "Mahfouz"
+    },
+    {
+        "code_auteur": 11,
+        "nom": "Taha",
+        "prenom": "Hussein"
+    },
+    {
+        "code_auteur": 12,
+        "nom": "Ghassan",
+        "prenom": "Kanafani"
+    },
+    {
+        "code_auteur": 13,
+        "nom": "Mahmoud",
+        "prenom": "Darwich"
+    },
+    {
+        "code_auteur": 14,
+        "nom": "ibn",
+        "prenom": "khaldoun"
+    },
+    {
+        "code_auteur": 15,
+        "nom": "Jibran Khalil",
+        "prenom": "Jibran"
+    },
+    {
+        "code_auteur": 16,
+        "nom": "Nizar",
+        "prenom": "Kabbani"
+    },
+    {
+        "code_auteur": 17,
+        "nom": "Hassan",
+        "prenom": "Al-Banna"
+    },
+    {
+        "code_auteur": 18,
+        "nom": "Ahmed Khaled",
+        "prenom": "Tawfik"
+    },
+    {
+        "code_auteur": 19,
+        "nom": "Stendhal",
+        "prenom": ""
+    },
+    {
+        "code_auteur": 21,
+        "nom": "marwa",
+        "prenom": "marwa"
+    }
+]

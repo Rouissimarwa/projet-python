@@ -1,0 +1,245 @@
+[
+    {
+        "code_livre": 2,
+        "titre": "L'Étranger",
+        "auteur_id": 2,
+        "nbre_pages": 0,
+        "exemplaires": 7,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 3,
+        "titre": "La Peste",
+        "auteur_id": 2,
+        "nbre_pages": 50,
+        "exemplaires": 4,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 4,
+        "titre": "Les Misérables",
+        "auteur_id": 3,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": false,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 5,
+        "titre": "Notre-Dame de Paris",
+        "auteur_id": 3,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": false,
+        "nb_emprunt_total": 1
+    },
+    {
+        "code_livre": 6,
+        "titre": "Le Comte de Monte-Cristo",
+        "auteur_id": 4,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": false,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 7,
+        "titre": "Vingt Mille Lieues Sous les Mers",
+        "auteur_id": 5,
+        "nbre_pages": 0,
+        "exemplaires": 8,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 8,
+        "titre": "L'Île Mystérieuse",
+        "auteur_id": 5,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 9,
+        "titre": "شروق وغروب",
+        "auteur_id": 10,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 10,
+        "titre": "اللص والكلاب",
+        "auteur_id": 10,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 11,
+        "titre": "الأيام",
+        "auteur_id": 11,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 12,
+        "titre": "رجال في الشمس",
+        "auteur_id": 12,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 13,
+        "titre": "عائد إلى حيفا",
+        "auteur_id": 12,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 14,
+        "titre": "ذاكرة للنسيان",
+        "auteur_id": 13,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 15,
+        "titre": "ديوان نزار قباني",
+        "auteur_id": 16,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 16,
+        "titre": "رسائل جبران",
+        "auteur_id": 15,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 17,
+        "titre": "المقدمة",
+        "auteur_id": 14,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 18,
+        "titre": "يوتوبيا",
+        "auteur_id": 18,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 19,
+        "titre": "الغرفة 207",
+        "auteur_id": 18,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 20,
+        "titre": "Harry Potter à l'École des Sorciers",
+        "auteur_id": 6,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 21,
+        "titre": "1984",
+        "auteur_id": 7,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 22,
+        "titre": "الأجنحة المتكسرة",
+        "auteur_id": 15,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 23,
+        "titre": "قنديل أم هاشم",
+        "auteur_id": 11,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 24,
+        "titre": "ديوان محمود درويش",
+        "auteur_id": 13,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 25,
+        "titre": "Game of Thrones",
+        "auteur_id": 9,
+        "nbre_pages": 0,
+        "exemplaires": 45,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 26,
+        "titre": "A Clash of Kings",
+        "auteur_id": 9,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 27,
+        "titre": "Le Rouge et le Noir",
+        "auteur_id": 19,
+        "nbre_pages": 0,
+        "exemplaires": 1,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    },
+    {
+        "code_livre": 28,
+        "titre": "marwamarwa",
+        "auteur_id": 15,
+        "nbre_pages": 88,
+        "exemplaires": 4,
+        "disponible": true,
+        "nb_emprunt_total": 0
+    }
+]
